@@ -1,32 +1,70 @@
-# Hi there! I'm Rithwik Kandakatla
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Rithwik Kandakatla: backend engineering, RAG applications and full-stack products" width="760">
+</picture>
 
-🎓 CSE Student at Kakatiya Institute of Technology and Science, Warangal  
-💻 Interested in Web Development, Java, Python, and Machine Learning
+**AI Engineer and Software Developer** · Warangal, India · B.Tech CSE, class of 2027
 
-## 🛠 Skills & Technologies
+I am a computer science undergraduate at Kakatiya Institute of Technology and Science and co-founder of DevFrames. Most of my work sits where backend engineering meets applied AI: designing APIs, modelling data, and making language models useful on real documents.
 
-### Programming Languages
-![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge)
-![C](https://img.shields.io/badge/C-blue?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-yellow?style=for-the-badge)
+[Portfolio](https://kandakatlarithwik.github.io/RithwikPortfolio/) · [LinkedIn](https://linkedin.com/in/rithwik-kandakatla) · [Email](mailto:rithwikkandakatla@gmail.com)
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-red?style=for-the-badge)
-![CSS3](https://img.shields.io/badge/CSS3-blue?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge)
+---
 
-### Tools & Platforms
-![VS Code](https://img.shields.io/badge/VS_Code-blue?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-orange?style=for-the-badge)
+## Selected work
 
-### Machine Learning
-![NumPy](https://img.shields.io/badge/NumPy-blue?style=for-the-badge)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-orange?style=for-the-badge)
-![Edge Impulse](https://img.shields.io/badge/Edge_Impulse-purple?style=for-the-badge)
-![Google Teachable Machine](https://img.shields.io/badge/Teachable_Machine-red?style=for-the-badge)
+### MediAI, an AI medical assistant platform
+[Live demo](https://mediai2026.vercel.app/) · [Source](https://github.com/KandakatlaRithwik/MediAI)
 
+A five-module platform for contextual healthcare assistance, including symptom checking and medical report analysis.
 
-## 📫 Connect with Me
-- 📧 Email: rithwikkandakatla@gmail.com
-- 🔗 LinkedIn: https://linkedin.com/in/rithwik-kandakatla
-- 🌐 Portfolio: https://kandakatlarithwik.github.io/RithwikPortfolio/
+- **Pipeline:** OCR and NLP read the reports; retrieval over ChromaDB grounds Google Gemini's responses
+- **Backend:** FastAPI and PostgreSQL with JWT authentication
+- **Frontend:** React
+- **What testing taught me:** live integration tests exposed bugs in SQLAlchemy session handling, JWT handling and report-parser alias mapping
+
+### RentEase, a furniture and appliance rental platform
+[Live demo](https://rent-ease-furniture-appliance-renta.vercel.app/) · [Source](https://github.com/KandakatlaRithwik/RentEase-Furniture-Appliance-Rental-Platform)
+
+A full-stack rental application on React, Node.js, Express and MongoDB, with an admin portal.
+
+### Sign language translator
+An ESP32-CAM system that classifies hand gestures in real time using an Edge Impulse model trained on 1,200+ images, paired with an Android app that turns the recognised gestures into readable text.
+
+---
+
+## Experience
+
+**Co-Founder and Full-Stack Developer, DevFrames** · 2026 to present
+Delivering full-stack web and AI-powered solutions for clients.
+
+**Full-Stack Web Development Intern, Unified Mentor** · Apr to Oct 2026
+Built three full-stack applications in React, Node.js and MongoDB with secure authentication and responsive dashboards.
+
+**Backend Developer Intern, CodeAlpha** · Jun to Jul 2026
+Engineered more than 10 REST APIs in Node.js and Express.
+
+**Industrial IoT Intern, NIT Warangal** · May to Jun 2025
+Developed edge AI and Industrial IoT solutions for real-time gesture recognition on ESP32-CAM and Arduino Uno.
+
+---
+
+## Toolkit
+
+| Area | What I use |
+| :--- | :--- |
+| Languages | Python, Java, JavaScript, SQL, C |
+| Backend | FastAPI, Node.js, Express, REST APIs, JWT |
+| Data | PostgreSQL, MySQL, MongoDB |
+| AI | RAG, NLP, OCR, ChromaDB, Gemini API |
+| Frontend | React, HTML, CSS |
+| Embedded | ESP32-CAM, Arduino Uno, Edge Impulse |
+
+**Foundations:** data structures and algorithms, DBMS, object-oriented programming, AI and machine learning
+
+## Certifications
+
+- NPTEL, Database Management Systems (2025)
+- CodeAlpha, Backend Developer certificate and letter of recommendation (2026)
+- Blackbucks, MERN Stack Engineer, eight-week internship (2026)
+- Cisco Networking Academy, Data Analytics Essentials (2026)
