@@ -1,4 +1,4 @@
-
+KANDAKATLA RITHWIK
 **AI Engineer and Software Developer** · Warangal, India · B.Tech CSE, class of 2027
 
 I am a computer science undergraduate at Kakatiya Institute of Technology and Science and co-founder of DevFrames. Most of my work sits where backend engineering meets applied AI: designing APIs, modelling data, and making language models useful on real documents.
