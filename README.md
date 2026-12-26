@@ -1,7 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Rithwik Kandakatla: backend engineering, RAG applications and full-stack products" width="760">
-</picture>
 
 **AI Engineer and Software Developer** · Warangal, India · B.Tech CSE, class of 2027
 
